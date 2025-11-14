@@ -1,0 +1,42 @@
+/**
+ * 文件：styles/main.css
+ * 模块：全局样式
+ * 作用：提供全局基础样式与布局变量，支撑特性模块统一视觉
+ * 数据来源：[临时硬编码] 依据设计约定设置颜色与间距
+ * 依赖：Element Plus、系统字体
+ * @created 2025-11-14
+ * @modified 2025-11-14
+ */
+:root {
+  --ugs-bg: #f5f7fa;
+  --ugs-border: #e5e7eb;
+  --ugs-text: #1f2937;
+  --ugs-subtext: #6b7280;
+  --ugs-primary: #2563eb;
+}
+
+html,
+body,
+#app {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'PingFang SC', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, 'Microsoft YaHei', sans-serif;
+  background-color: var(--ugs-bg);
+  color: var(--ugs-text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.el-card {
+  border-radius: 10px;
+}
+
+.page-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--ugs-text);
+  margin: 0 0 16px;
+}
